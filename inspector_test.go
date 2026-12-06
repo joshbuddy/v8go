@@ -4,7 +4,7 @@ import (
 	"reflect"
 	"testing"
 
-	v8 "github.com/tommie/v8go"
+	v8 "github.com/joshbuddy/v8go"
 )
 
 type consoleAPIMessage struct {
